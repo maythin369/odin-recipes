@@ -1,0 +1,1 @@
+This project is meant to practice basic HTML skills.
